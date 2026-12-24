@@ -10,7 +10,7 @@ const addStar=k=>{STARS[k]=1;try{localStorage.setItem('amna-stars',JSON.stringif
 /* ---- sounds ---- */
 let ac,out,mg,talking=false;const bufs={};
 const buf=n=>bufs[n]??=fetch(BASE+'shared/snd/'+n+'.mp3').then(r=>r.arrayBuffer()).then(b=>new Promise((y,x)=>ac.decodeAudioData(b,y,x))).catch(()=>null);
-const duck=()=>{if(ac)mg.gain.setTargetAtTime(S.music?(talking?.04:.15):0,ac.currentTime,.25)};
+const duck=()=>{if(ac)mg.gain.setTargetAtTime(S.music&&!window.QUIET?(talking?.04:.15):0,ac.currentTime,.25)};
 const syn=window.speechSynthesis;
 function audio(){
  if(ac){if(ac.state!='running')ac.resume();return}

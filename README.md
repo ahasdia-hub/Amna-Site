@@ -11,6 +11,10 @@
 | الأشكال | `shapes/` |
 | الألوان | `colors/` |
 | ألعاب التفكير | `think/` |
+| المتاهات | `maze/` |
+| المطبخ | `cook/` |
+| الموسيقى | `music/` |
+| الحديقة | `garden/` |
 
-النصوص والألعاب كلها في `shared/games.js`، والصوت وردود فعل أمونة في `shared/core.js`.
+النصوص والألعاب كلها في `shared/games.js` و`shared/games2.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
