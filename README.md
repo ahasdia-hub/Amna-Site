@@ -23,6 +23,11 @@
 | الفضاء | `space/` |
 | المهن | `jobs/` |
 | المتعاكسات | `opp/` |
+| المزرعة | `farm/` |
+| الطقس | `weather/` |
+| مشاعري | `feel/` |
+| السوق | `market/` |
+| الرسم | `draw/` |
 
-النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games6.js`، والصوت وردود فعل أمونة في `shared/core.js`.
+النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games7.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
