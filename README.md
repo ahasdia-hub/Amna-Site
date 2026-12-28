@@ -19,6 +19,10 @@
 | يومي الجميل | `day/` |
 | البحر | `sea/` |
 | السيارات | `cars/` |
+| جسمي | `body/` |
+| الفضاء | `space/` |
+| المهن | `jobs/` |
+| المتعاكسات | `opp/` |
 
-النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` و`games4.js`، والصوت وردود فعل أمونة في `shared/core.js`.
+النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games6.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
