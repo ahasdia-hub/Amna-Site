@@ -28,6 +28,11 @@
 | مشاعري | `feel/` |
 | السوق | `market/` |
 | الرسم | `draw/` |
+| الديناصورات | `dino/` |
+| ملابسي | `clothes/` |
+| الحفلة | `party/` |
+| بيتي | `house/` |
+| الرياضة | `sport/` |
 
-النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games7.js`، والصوت وردود فعل أمونة في `shared/core.js`.
+النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games8.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
