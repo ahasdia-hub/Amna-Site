@@ -43,6 +43,16 @@
 | السيرك | `circus/` |
 | الروبوت | `robot/` |
 | وقت النوم | `sleep/` |
+| القطب المتجمد | `polar/` |
+| الصحراء | `desert/` |
+| القراصنة | `pirate/` |
+| المخبز | `bakery/` |
+| عيادة الحيوانات | `vet/` |
+| المختبر | `lab/` |
+| الطيور | `birds/` |
+| المطعم | `diner/` |
+| ورشة البناء | `build/` |
+| كوكبنا النظيف | `earth/` |
 
-النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games10.js`، والصوت وردود فعل أمونة في `shared/core.js`.
+النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games11.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
