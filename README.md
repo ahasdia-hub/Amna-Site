@@ -7,6 +7,7 @@
 | القسم | المجلد |
 |---|---|
 | قصة «أمونة في حديقة الحيوانات» | `book/` |
+| لعبة «أين دبدوب؟» | `bear/` |
 | الحساب | `math/` |
 | الأشكال | `shapes/` |
 | الألوان | `colors/` |
@@ -56,3 +57,4 @@
 
 النصوص والألعاب كلها في `shared/games.js` و`games2.js` و`games3.js` إلى `games11.js`، والصوت وردود فعل أمونة في `shared/core.js`.
 الخط: Baloo Bhaijaan 2 (رخصة OFL، في `shared/fonts/OFL.txt`).
+لعبة «أين دبدوب؟» مستقلة في `bear/bear.js` و`bear/bear.css`، وصورها في `bear/img/`.
